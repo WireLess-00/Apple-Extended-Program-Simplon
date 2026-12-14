@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Xcode & Swift Playgrounds
+xcuserdata/
+*.xcuserstate
+DerivedData/
+*.playground/build/
+
+# Secrets & clés API (sécurité)
+.env
+.env.*
+!.env.example
